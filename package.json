@@ -1,0 +1,27 @@
+{
+  "name": "gta-6-for-scratch",
+  "version": "1.0.0",
+  "description": "",
+  "keywords": [],
+  "homepage": "https://github.com/atharvchoudhari123/gta-6-for-scratch#readme",
+  "bugs": {
+    "url": "https://github.com/atharvchoudhari123/gta-6-for-scratch/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/atharvchoudhari123/gta-6-for-scratch.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "private": true,
+  "type": "module",
+  "main": "index.html",
+  "scripts": { "dev": "vite", "build": "vite build", "preview": "vite preview" },
+  "dependencies": {
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "vite": "^8.4.1"
+  }
+}
