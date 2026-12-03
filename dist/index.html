@@ -4,8 +4,8 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Neon Coast — 3D Prototype</title>
-    <script type="module" crossorigin src="/assets/index-Bhr9BQdd.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-Cmto1iLN.css">
+    <script type="module" crossorigin src="/assets/index-0GCtsfN-.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-BH7ZzoP2.css">
   </head>
   <body>
     <main class="game-shell">
@@ -13,7 +13,9 @@
       <section class="hud">
         <div><strong>City Streets</strong><span id="mode">On foot</span></div>
         <div>Cash: $<span id="cash">0</span> · Wanted: <span id="wanted">☆☆☆☆☆</span></div>
-        <p>WASD / Arrow keys to move · E to enter or exit cars · Collect the blue markers</p>
+        <p>WASD move/drive · E enter/exit · F interact/mission · Space target practice · Collect blue markers</p>
+        <div id="mission">Mission: Find the yellow marker</div>
+        <canvas id="minimap" width="160" height="160" aria-label="Minimap"></canvas>
       </section>
     </main>
   </body>

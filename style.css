@@ -8,3 +8,5 @@ body { margin: 0; overflow: hidden; background: #11151b; }
 .hud strong { color: #7ee787; }
 .hud span { color: #f4d35e; margin-left: 10px; }
 .hud p { margin-top: 8px; color: #e6edf3; font-size: 13px; }
+#mission { margin-top: 6px; color: #f4d35e; font-size: 14px; }
+#minimap { position: fixed; right: 16px; bottom: 16px; width: 160px; height: 160px; border: 2px solid #e6edf3; background: #18202a; opacity: .92; }
