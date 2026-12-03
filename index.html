@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>City Streets Prototype</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <canvas id="game" width="960" height="540" aria-label="City Streets game"></canvas>
+      <section class="hud">
+        <div><strong>City Streets</strong><span id="mode">On foot</span></div>
+        <div>Cash: $<span id="cash">0</span> · Wanted: <span id="wanted">☆☆☆☆☆</span></div>
+        <p>WASD / Arrow keys to move · E to enter or exit cars · Collect the blue markers</p>
+      </section>
+    </main>
+    <script src="game.js"></script>
+  </body>
+</html>
